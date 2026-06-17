@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="72AE93F2-60DB-8738-34AF-D3779E087163" name="EMPLEADOS">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-30 23:59:34 UTC</createdTime>
+<generatorID>4BA1D5AB-7E65-8839-F33F-70D344A25F2C</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_Empleados" id="C84E8553-D99D-7EA5-254E-1C9D9019BB22">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-30 23:59:34 UTC</createdTime>
+<generatorID>6B283AE4-B8F7-BCCC-B1D7-B864A3652744</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nombre_Emp" id="A6D5F9D5-25F9-1097-E5B2-41BEF5670BAC">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-30 23:59:34 UTC</createdTime>
+<generatorID>0FC91F92-C2BA-F603-B273-173696A4B354</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Apellido_Emp" id="3BDDE718-E2C1-15EA-7182-D37ABD360971">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-30 23:59:34 UTC</createdTime>
+<generatorID>5189289D-F146-F07C-13BC-DA30C410C16E</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Cargo" id="A0BDBAC7-D5AC-1615-07BB-F010D924DA8F">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-30 23:59:34 UTC</createdTime>
+<generatorID>BBDABDE5-B8A2-E442-EB39-0DFE24CEF633</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Telefono" id="EE02C2EB-219A-131C-1BC5-E9E7F3F664E8">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-30 23:59:34 UTC</createdTime>
+<generatorID>BBAEAB4A-4BE2-1D30-26C7-7FE58E3F398A</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>9 CHAR</dataTypeSize>
+<ownDataTypeParameters>9 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Correo_Emp" id="8F1A8C7E-2468-1201-2E7E-273ACC26E37D">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-30 23:59:34 UTC</createdTime>
+<generatorID>5F2525E6-09CD-C4EA-E926-CC7EFE765651</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5CB9A56D-C926-CEEB-A623-DD74B1FDF158" name="EMPLEADOS_PK">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-30 23:59:34 UTC</createdTime>
+<generatorID>BE701616-6E60-C018-1475-0FB545C8B9E6</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C84E8553-D99D-7EA5-254E-1C9D9019BB22"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

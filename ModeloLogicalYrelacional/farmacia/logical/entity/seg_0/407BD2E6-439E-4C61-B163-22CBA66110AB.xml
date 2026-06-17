@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="407BD2E6-439E-4C61-B163-22CBA66110AB" name="CATEGORIA">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:29:57 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Categoria" id="5E3FA013-C110-2978-7317-3384497B8CE1">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:30:24 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nombre_Categoria" id="C52ED12A-536E-11C8-C816-146FB25FDAF8">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:30:39 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="441CC6F9-B199-4116-92E3-5D1869A499AB" name="CATEGORIA PK">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:30:37 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>5E3FA013-C110-2978-7317-3384497B8CE1</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

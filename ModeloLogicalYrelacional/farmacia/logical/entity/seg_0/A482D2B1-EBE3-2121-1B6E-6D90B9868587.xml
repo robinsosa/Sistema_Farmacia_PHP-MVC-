@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A482D2B1-EBE3-2121-1B6E-6D90B9868587" name="PROVEDOR">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:38:52 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Proveedor" id="36FDFC9D-5CC6-6DEA-B2E6-31578D2A7CBA">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:39:00 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nombre_Empr" id="99EC6515-8AEF-340C-38BF-491A4D0842EA">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:39:47 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Telefono_Prove" id="90DFA890-F619-0C60-F7EB-BD66FA84DAA3">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:40:35 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>9 CHAR</dataTypeSize>
+<ownDataTypeParameters>9 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Direccion" id="A0FA1425-8A53-22D9-4722-F270D727205A">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:41:03 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F8D5B0C2-241E-FF59-479F-9DE50196F077" name="PROVEDOR PK">
+<createdBy>Desarrollador</createdBy>
+<createdTime>2026-05-19 19:39:44 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>36FDFC9D-5CC6-6DEA-B2E6-31578D2A7CBA</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

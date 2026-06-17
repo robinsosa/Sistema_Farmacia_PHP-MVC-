@@ -1,0 +1,123 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="BBFBD057-46E4-3490-F7A8-A4C5D9B774A8" name="DETALLE_VENTA">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-25 04:32:39 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Detalle" id="CA8F9BBE-504B-8EF5-ABAB-BA2D6D76C1D7">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-25 04:33:47 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_Ventas" id="19FEC307-0640-33CA-5A0B-5BF6920EFD2D">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-25 04:37:02 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_Medicamento" id="823DA48B-8499-80B0-2186-B98BA7E664D1">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-25 04:37:30 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Cantidad" id="93C36475-B1C3-1E86-EF7E-1F1DC59C4BDB">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-25 04:37:45 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Subtotal" id="6A2826E1-DAA8-1FCC-C626-98C4452B71AB">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-25 04:40:10 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_Ventas1" id="0A766389-8B69-9E6F-1C14-C26DDF2B965E">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-25 04:47:58 UTC</createdTime>
+<generatorID>9E82D93F-B0B9-CBC9-3CB9-A1C44531AC27</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<referedAttribute>829D6663-0B95-105C-88D5-CDBD7B1764E5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_Medicamento1" id="F73474EC-D78C-F98E-0354-84DDF4D76690">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-25 04:48:56 UTC</createdTime>
+<generatorID>61C0F96D-E119-DE96-C90A-BC10DD1C4AB2</generatorID>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<referedAttribute>243FEDF3-1599-074F-74BA-573CC6B75060</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4DAB0B88-EB7D-7ABB-D29A-1743B55567C5" name="DETALLE_VENTA PK">
+<createdBy>Intel Core i7</createdBy>
+<createdTime>2026-05-25 04:36:19 UTC</createdTime>
+<ownerDesignName>farmacia</ownerDesignName>
+<engineerTo>
+<item key="60C9E505-9F35-4B8C-2C93-55ECBE3DAF03" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>CA8F9BBE-504B-8EF5-ABAB-BA2D6D76C1D7</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
